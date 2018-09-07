@@ -21,7 +21,7 @@
 
 09/15-10/15: Finish DNA extraction and send for sequencing
 
-**Committee meeting and qualify exam** 
+**Committee meeting and comprehensive exam** 
 
 *--End of October--*
 
