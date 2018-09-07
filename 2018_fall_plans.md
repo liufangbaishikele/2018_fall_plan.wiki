@@ -23,7 +23,7 @@
 
 **Committee meeting and qualify exam** 
 
-*--Early October--*
+*--End of October--*
 
 **Graduation tracking**
 
