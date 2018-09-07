@@ -1,1 +1,0 @@
-## 1) First presentation: comprehensive present practice
